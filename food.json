@@ -1,0 +1,24 @@
+
+[
+  {
+    "name": "Jollibee",
+    "description": "Famous for Chickenjoy and Jolly Spaghetti.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Jollibee_at_Robinsons_Place_Mall_in_Manila.jpg/800px-Jollibee_at_Robinsons_Place_Mall_in_Manila.jpg",
+    "latitude": 8.367493,
+    "longitude": 124.865383
+  },
+  {
+    "name": "Sonsona's lutong bahay",
+    "description": "Love their Tonila and iced Dinuguan!",
+    "image": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f1/Manolo_Fortich_%28Bukidnon%3B_11-27-2021%29.jpg/1024px-Manolo_Fortich_%28Bukidnon%3B_11-27-2021%29.jpg",
+    "latitude": 8.367867,  
+    "longitude": 124.861269
+  },
+  {
+    "name": "Frontyard Snack Bar",
+    "description": "Best Burger and Iced Coffee combo.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Whopper.jpg/1280px-Whopper.jpg",
+    "latitude": 8.365067,
+    "longitude": 124.865391
+  }
+]
